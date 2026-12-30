@@ -1,0 +1,81 @@
+/* ==========================================================================
+   PATIL BIRYANI WALA — DESIGN TOKENS
+   Luxury Indian Culinary Palette & Typographic System
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --pbw-black: #10100E;
+  --pbw-obsidian: #0A0A08;
+  --pbw-charcoal: #171713;
+  --pbw-charcoal-elevated: #1E1E19;
+  --pbw-pure-black: #000000;
+
+  --pbw-green: #153B2B;
+  --pbw-green-deep: #0C251B;
+  --pbw-green-mid: #1B4B37;
+  --pbw-green-light: #246148;
+
+  --pbw-saffron: #F5A623;
+  --pbw-saffron-deep: #D9820B;
+  --pbw-saffron-soft: rgba(245, 166, 35, 0.14);
+
+  --pbw-gold: #D9A441;
+  --pbw-gold-light: #F2D07D;
+  --pbw-gold-dark: #9B6E1F;
+  --pbw-gold-border: rgba(217, 164, 65, 0.28);
+  --pbw-gold-border-strong: rgba(217, 164, 65, 0.58);
+
+  --pbw-cream: #FFF4DF;
+  --pbw-cream-soft: #E5D7BF;
+  --pbw-cream-muted: #B9AA92;
+  --pbw-cream-subtle: rgba(255, 244, 223, 0.08);
+
+  --pbw-whatsapp: #25D366;
+  --pbw-whatsapp-deep: #189D4A;
+
+  /* Luxury Gradients */
+  --grad-gold: linear-gradient(135deg, #F5D589 0%, #D9A441 42%, #F5A623 76%, #B47E22 100%);
+  --grad-gold-text: linear-gradient(125deg, #FFF4DF 0%, #F2D07D 28%, #F5A623 64%, #D9A441 100%);
+  --grad-gold-shine: linear-gradient(110deg, transparent 25%, rgba(255, 244, 223, 0.42) 50%, transparent 75%);
+  --grad-green-radial: radial-gradient(circle at 22% 30%, #1F543E 0%, #153B2B 42%, #0B1F17 100%);
+  --grad-dark-section: linear-gradient(180deg, #10100E 0%, #141410 50%, #10100E 100%);
+
+  /* Typography */
+  --font-display: 'Cinzel', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-signature: 'Great Vibes', 'Brush Script MT', cursive;
+
+  /* Spacing & Layout */
+  --container-max: 1260px;
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
+  --section-pad-x: clamp(1.25rem, 4vw, 2.5rem);
+  --nav-height: 78px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-soft: 0 12px 36px rgba(0, 0, 0, 0.42);
+  --shadow-deep: 0 28px 70px rgba(0, 0, 0, 0.65);
+  --shadow-gold: 0 10px 30px rgba(217, 164, 65, 0.24);
+  --shadow-gold-strong: 0 16px 46px rgba(245, 166, 35, 0.34);
+
+  /* Motion */
+  --ease-royal: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-nav: 50;
+  --z-floating: 60;
+  --z-drawer: 80;
+  --z-lightbox: 100;
+  --z-preloader: 200;
+}
